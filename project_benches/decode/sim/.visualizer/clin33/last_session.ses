@@ -1,0 +1,105 @@
+<!-- THIS IS TOOL GENERATED SESSION FILE. PLEASE DO NOT MODIFY THIS -->
+<!DOCTYPE visualizer_session>
+<session skip_do_file="0" version="3">
+ <app argc="10">
+  <argv pos="0" value="vsim"/>
+  <argv pos="1" value="-l"/>
+  <argv pos="2" value="./logs/run.log"/>
+  <argv pos="3" value="+UVM_VERBOSITY=UVM_HIGH"/>
+  <argv pos="4" value="+UVM_TESTNAME=decode_test"/>
+  <argv pos="5" value="+notimingchecks"/>
+  <argv pos="6" value="design.bin"/>
+  <argv pos="7" value="-do"/>
+  <argv pos="8" value=" set NoQuitOnFinish 1;onbreak {resume};run 0; run -all; do wave.do;"/>
+  <argv pos="9" value="+_sv_debug_+vsim+UVM_VERBOSITY=UVM_HIGHhvl_top_opt-sv_seed1+UVM_TESTNAME=decode_test+notimingchecks-suppress8887-visualizer=design.bin-qwavedb=+signal+memory+class+transaction-classdebug-uvmcontrol=all"/>
+ </app>
+ <window_config>
+  <expanded_mode enabled="false"/>
+  <dockareas top="0" left="655" right="352" bottom="431"/>
+  <taborder left="files+testbench+structure+" right="drvrecadv+" bottom="transcript+wave+"/>
+  <activetab activewindow="wave" left="testbench" right="drvrecadv" bottom="wave"/>
+  <window geometry="AdnQywADAAD///t9///86v///gv///4L///7ff///Or///4L///+C/////8AAAAADXD///t9///86v///gv///4L" undocked="0" visible="1" windowstate="" type="files" dock_location="left"/>
+  <window geometry="AdnQywADAAAAAAAAAAAAPgAAAo4AAAL9AAAAAAAAAD4AAAKOAAAC/QAAAAAAAAAADXAAAAAAAAAAPgAAAo4AAAL9" undocked="0" visible="1" windowstate="" type="testbench" dock_location="left"/>
+  <window geometry="AdnQywADAAD///t9///7bv///gv///4L///7ff//+27///4L///+C/////8AAAAADXD///t9///7bv///gv///4L" undocked="0" visible="1" windowstate="" type="structure" dock_location="left"/>
+  <window geometry="AdnQywADAAAAAANpAAAAPgAABMgAAAMdAAADaQAAAD4AAATIAAADHQAAAAAAAAAADXAAAANpAAAAPgAABMgAAAMd" undocked="0" visible="1" windowstate="" type="drvrecadv" dock_location="right"/>
+  <window geometry="AdnQywADAAD///lc///8ff///gv///4L///5XP///H3///4L///+C/////8AAAAADXD///lc///8ff///gv///4L" undocked="0" visible="1" windowstate="" type="transcript" dock_location="bottom"/>
+  <window geometry="AdnQywADAAAAAAAAAAADJAAABMgAAASyAAAAAAAAAyQAAATIAAAEsgAAAAAAAAAADXAAAAAAAAADJAAABMgAAASy" undocked="0" visible="1" windowstate="" type="wave" dock_location="bottom"/>
+  <window geometry="AdnQywADAAAAAAEWAAAAKwAABd4AAAUwAAABFgAAAEEAAAXeAAAFMAAAAAAAAAAADXAAAAEWAAAAQQAABd4AAAUw" undocked="0" visible="1" windowstate="AAAA/wAAAAD9AAAAAwAAAAAAAAKPAAAC4PwCAAAAAfwAAAA+AAAC4AAAARABAAAf+gAAAAECAAAAA/sAAAAKAGYAaQBsAGUAcwEAAAAA/////wAAAGEA////+wAAACQAdABlAHMAdABiAGUAbgBjAGgAVQB2AG0AVwBpAG4AQwBsAHMBAAAAAP////8AAADwAP////sAAAASAHMAdAByAHUAYwB0AHUAcgBlAQAAAAD/////AAAApAD///8AAAABAAABYAAAAuD8AgAAAAH7AAAAEgBkAHIAdgByAGUAYwBhAGQAdgEAAAA+AAAC4AAAAIIA////AAAAAwAABMkAAAGv/AEAAAAB/AAAAAAAAATJAAADLgD////6AAAAAQEAAAAC+wAAABQAdAByAGEAbgBzAGMAcgBpAHAAdAEAAAAA/////wAAAGcA////+wAAACgAVwBhAHYAZQAwAF8AdwBhAHYAZQBGAG8AcgBtAFcAaQBuAEMAbABzAQAAAAD/////AAADLgD///8AAADOAAAC4AAAAAQAAAAEAAAACAAAAAj8AAAAAQAAAAIAAAAFAAAAKABNAGEAaQBuAF8ASABpAHMAdABvAHIAeQBfAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAAAAAAAAAACQAUgBUAEwAXwBXAGkAbgBkAG8AdwBfAFQAbwBvAGwAQgBhAHIBAAAAgP////8AAAAAAAAAAAAAADYARwBJAEQAXwBTAHIAYwBWAGkAZQB3AF8ATwBwAHQAaQBvAG4AcwBfAFQAbwBvAGwAQgBhAHIBAAABGv////8AAAAAAAAAAAAAAEYARwBJAEQAXwBNAGEAaQBuAFMAcgBjAFcAaQBuAGQAbwB3AF8AVABpAG0AZQBTAGMAYQBsAGUAXwBUAG8AbwBsAEIAYQByAQAAAWX/////AAAAAAAAAAAAAAAiAEQAZQBiAHUAZwBnAGkAbgBnACAAVABvAG8AbABiAGEAcgEAAAOc/////wAAAAAAAAAA" type="rtl" dock_location="right"/>
+  <window path="/mnt/ncsudrive/c/clin33/fall_2026/ECE748/clin33_p2/project_benches/decode/tb/testbench/hdl_top.sv" geometry="AdnQywADAAAAAAAAAAAAAAAAB6AAAAK5AAAAAAAAAAAAAAegAAACuQAAAAAAAAAADXAAAAAAAAAAAAAAB6AAAAK5" undocked="0" visible="0" windowstate="" type="source" firstVisibleLine="25" dock_location="center"/>
+  <window path="/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/verilog_src/uvm-1.1d/src/base/uvm_root.svh" id="1" geometry="AdnQywADAAAAAAAAAAAAAAAAAMkAAAK9AAAAAAAAAAAAAADJAAACvQAAAAAAAAAADXAAAAAAAAAAAAAAAMkAAAK9" undocked="0" visible="1" windowstate="" type="source" firstVisibleLine="415" dock_location="center"/>
+ </window_config>
+ <wave_file_mgr>
+  <waveFile tagName="sim" waveType="0" fileName="/mnt/ncsudrive/c/clin33/fall_2026/ECE748/clin33_p2/project_benches/decode/sim/qwave.db"/>
+ </wave_file_mgr>
+ <gui>
+  <main_window visible="1">
+   <srcbrowser instancename="hdl_top" filepath="/mnt/ncsudrive/c/clin33/fall_2026/ECE748/clin33_p2/project_benches/decode/tb/testbench/hdl_top.sv"/>
+   <sourcetclcommands>
+    <tcl command="src activate source"/>
+    <tcl command="src top 26"/>
+   </sourcetclcommands>
+   <srcbrowser primary="true" filepath="/mnt/apps/public/COE/mg_apps/questa2025.1_1/questasim/verilog_src/uvm-1.1d/src/base/uvm_root.svh"/>
+   <sourcetclcommands>
+    <tcl command="src activate source1"/>
+    <tcl command="src top 416"/>
+   </sourcetclcommands>
+   <edge_gui cur_selection="AnyEdge"/>
+  </main_window>
+  <watchTower_cur_setting curActiveWaveFile="sim" customDisplayTimeUnitListStr="" curDisplayTimeUnitStr="1ns" curRadix="8" curDisplayTimeUnit="-9">
+   <curTime lowtime="3" hightime="0"/>
+  </watchTower_cur_setting>
+  <files/>
+  <testbench/>
+  <structure selection="hdl_top"/>
+  <drvrecadv/>
+  <transcript/>
+  <wave name="Wave0">
+   <timeunit value="11"/>
+   <frequnit value="2"/>
+   <showdiff value="0"/>
+  </wave>
+ </gui>
+ <wave_mgr sync_time_range="0">
+  <waveWindow displayGlobalView="1" value_tooltip="0" displayFileTag="1" justifySignalPath="Right" displayTimeUnit="-9" showMarkers="1" displayScopeName="1" primNudge="1" displayTimeUnitStr="1ns" signalHeight="19" displayLeadingZeros="0" displayGrid="0" wintype="4" valueWidth="83" displayRadixWithValue="1" alignBaseName="0" showSecCursor="1" nameWidth="148" snapToEdge="1" secNudge="1" waveWidth="951" swapRepresentationOfX="0" trackViewToTime="1">
+   <window name="Wave0">
+    <timeunit value="11"/>
+    <frequnit value="2"/>
+    <showdiff value="0"/>
+   </window>
+   <viewPort>
+    <beginTime lowtime="0" hightime="0"/>
+    <endTime lowtime="115" hightime="0"/>
+    <beginViewTime lowtime="0" hightime="0"/>
+    <endViewTime lowtime="115" hightime="0"/>
+    <beginLastViewTime lowtime="0" hightime="0"/>
+    <endLastViewTime lowtime="115" hightime="0"/>
+   </viewPort>
+   <primCursor lowtime="3" hightime="0"/>
+   <secCursor lowtime="0" hightime="0"/>
+   <wavetclcommands>
+    <tcl command="wave update off"/>
+    <tcl command="wave clearselection"/>
+    <tcl commandblock="custom radix definitions"></tcl>
+    <tcl command="wave update off"/>
+    <tcl command="wave zoom range 0 115"/>
+    <tcl command="wave add hdl_top.clk -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.reset -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.enable_decode -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.npc_in -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.dout -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.npc_out -tag sim -radix hexadecimal -select"/>
+    <tcl command="wave spacer {}"/>
+    <tcl command="wave add hdl_top.IR -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.E_control -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.W_control -tag sim -radix hexadecimal"/>
+    <tcl command="wave add hdl_top.Mem_control -tag sim -radix hexadecimal"/>
+    <tcl command="wave update on"/>
+    <tcl command="wave top 0"/>
+    <tcl command="wave marker add {Cursor 1} 5000ns Yellow"/>
+    <tcl command=""/>
+   </wavetclcommands>
+  </waveWindow>
+ </wave_mgr>
+ <mem_mgr/>
+ <windows/>
+</session>

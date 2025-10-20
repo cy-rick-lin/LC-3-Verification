@@ -1,0 +1,126 @@
+<certe_dump>
+  <instance type=" decode_test "> 
+     uvm_test_top 
+  
+     <instance type=" decode_environment "> 
+        env 
+  
+        <instance type=" decode_in_agent "> 
+           decode_in_agt 
+  
+           <port if_type = "uvm_analysis_port" txn_type = "anonymous"> 
+              agent_port 
+              <connection>  uvm_test_top.env.decode_pred.analysis_imp  </connection> 
+           </port> 
+  
+           <instance type=" decode_in_coverage "> 
+              cov 
+  
+              <imp if_type = "uvm_analysis_imp" txn_type = "anonymous"> 
+                 analysis_imp 
+              </imp> 
+           </instance> 
+  
+  
+           <instance type=" decode_in_driver "> 
+              drv 
+  
+              <port if_type = "uvm_analysis_port" txn_type = "anonymous"> 
+                 rsp_port 
+              </port> 
+  
+              <port if_type = "uvm_seq_item_pull_port" txn_type = "anonymous"> 
+                 seq_item_port 
+                 <connection>  uvm_test_top.env.decode_in_agt.seqr.seq_item_export  </connection> 
+              </port> 
+           </instance> 
+  
+  
+           <instance type=" decode_in_monitor "> 
+              mon 
+  
+              <port if_type = "uvm_analysis_port" txn_type = "anonymous"> 
+                 port 
+                 <connection>  uvm_test_top.env.decode_in_agt.agent_port  </connection> 
+                 <connection>  uvm_test_top.env.decode_in_agt.cov.analysis_imp  </connection> 
+              </port> 
+           </instance> 
+  
+  
+           <instance type=" uvm_sequencer "> 
+              seqr 
+  
+              <export if_type = "uvm_analysis_export" txn_type = "anonymous"> 
+                 rsp_export 
+                 <connection>  uvm_test_top.env.decode_in_agt.seqr.sqr_rsp_analysis_fifo.analysis_export  </connection> 
+              </export> 
+  
+              <imp if_type = "uvm_seq_item_pull_imp" txn_type = "anonymous"> 
+                 seq_item_export 
+              </imp> 
+           </instance> 
+  
+        </instance> 
+  
+  
+        <instance type=" decode_out_agent "> 
+           decode_out_agt 
+  
+           <port if_type = "uvm_analysis_port" txn_type = "anonymous"> 
+              agent_port 
+              <connection>  uvm_test_top.env.decode_scb.actual_exp  </connection> 
+           </port> 
+  
+           <instance type=" decode_out_coverage "> 
+              cov 
+  
+              <imp if_type = "uvm_analysis_imp" txn_type = "anonymous"> 
+                 analysis_imp 
+              </imp> 
+           </instance> 
+  
+  
+           <instance type=" decode_out_monitor "> 
+              mon 
+  
+              <port if_type = "uvm_analysis_port" txn_type = "anonymous"> 
+                 port 
+                 <connection>  uvm_test_top.env.decode_out_agt.agent_port  </connection> 
+                 <connection>  uvm_test_top.env.decode_out_agt.cov.analysis_imp  </connection> 
+              </port> 
+           </instance> 
+  
+        </instance> 
+  
+  
+        <instance type=" decode_predictor "> 
+           decode_pred 
+  
+           <imp if_type = "uvm_analysis_imp" txn_type = "anonymous"> 
+              analysis_imp 
+           </imp> 
+  
+           <port if_type = "uvm_analysis_port" txn_type = "anonymous"> 
+              port 
+              <connection>  uvm_test_top.env.decode_scb.predict_exp  </connection> 
+           </port> 
+        </instance> 
+  
+  
+        <instance type=" decode_scoreboard "> 
+           decode_scb 
+  
+           <imp if_type = "uvm_analysis_imp_actual" txn_type = "anonymous"> 
+              actual_exp 
+           </imp> 
+  
+           <imp if_type = "uvm_analysis_imp_predict" txn_type = "anonymous"> 
+              predict_exp 
+           </imp> 
+        </instance> 
+  
+     </instance> 
+  
+  </instance> 
+  
+  </certe_dump>
